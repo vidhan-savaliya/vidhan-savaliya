@@ -1,130 +1,216 @@
-# Hi there, I'm Vidhan Savaliya 
+# Hi, I'm Vidhan Savaliya 👋
 
-### Machine Learning Engineer | Deep Learning | Computer Vision | MLOps
+### Machine Learning Engineer · Deep Learning · Computer Vision · AI Research
 
-I design, build, and deploy AI systems that transform data into real-world impact. My work spans Machine Learning, Deep Learning, Computer Vision, and scalable AI infrastructure, with a strong focus on building production-ready solutions rather than just experiments.
+I build **intelligent, robust, and production-ready AI systems** at the intersection of Machine Learning, Deep Learning, Computer Vision, and AI infrastructure.
 
-I am particularly interested in model robustness, adversarial machine learning, diffusion models, vision transformers, and efficient deployment of AI applications.
+My work focuses on taking ideas from **research → experimentation → deployment**, with particular interests in **adversarial machine learning, model robustness, Vision Transformers, diffusion models, and efficient AI systems**.
 
----
-
-##  About Me
-
-*  Building end-to-end AI and Deep Learning solutions
-*  Exploring Adversarial AI, Robustness, and Security in ML
-*  Specialized in Computer Vision and Visual Intelligence
-*  Deploying scalable ML systems with modern MLOps practices
-*  Continuously learning and researching emerging AI technologies
-*  Passionate about solving practical problems using Artificial Intelligence
+I enjoy understanding how models work under the hood, finding where they fail, and building systems that are not only accurate—but **reliable, scalable, and useful in the real world**.
 
 ---
 
-##  Core Expertise
+## 🧠 About Me
 
-### Machine Learning
+* 🔭 Working on **Machine Learning, Deep Learning & Computer Vision**
+* 🧪 Exploring **Adversarial Machine Learning & AI Robustness**
+* 👁️ Interested in **Vision Transformers, Generative AI & Diffusion Models**
+* ⚙️ Building **end-to-end ML systems and production AI applications**
+* 🚀 Interested in **MLOps, model serving & scalable AI infrastructure**
+* 📚 Continuously exploring emerging research in **AI & Deep Learning**
+* 🤝 Open to interesting **AI/ML research and engineering collaborations**
 
-* Supervised & Unsupervised Learning
-* Feature Engineering
-* Time Series Forecasting
-* Ensemble Methods
-* Model Optimization & Evaluation
+---
 
-### Deep Learning
+## 🔬 Research & Technical Interests
 
-* Convolutional Neural Networks (CNNs)
+My current interests revolve around making AI systems more capable, efficient, and robust.
+
+**Computer Vision**
+
 * Vision Transformers (ViTs)
-* Recurrent Neural Networks (RNNs)
-* Autoencoders
-* Transfer Learning
-* Representation Learning
-
-### Computer Vision
-
-* Object Detection
+* Object Detection & Tracking
 * Image Classification
 * Semantic Segmentation
-* Face Analysis
-* Tracking Systems
-* Real-Time Vision Applications
+* Visual Representation Learning
+* Real-Time Vision Systems
 
-### AI Security & Research
+**AI Security & Robustness**
 
-* Adversarial Attacks (FGSM, PGD)
-* Vision Transformer Robustness
-* Diffusion Model Security
+* Adversarial Machine Learning
+* FGSM & PGD Attacks
+* Adversarial Robustness
+* Vision Model Security
 * Model Explainability
 * Robust AI Systems
 
-### MLOps & Deployment
+**Generative AI**
 
+* Diffusion Models
+* Generative Vision Systems
+* Representation Learning
+* Multimodal AI
+
+**Machine Learning Systems**
+
+* Model Optimization
 * Model Serving
-* API Development
-* Containerization
-* CI/CD for Machine Learning
+* ML APIs
+* Containerized Deployment
 * Experiment Tracking
 * Production ML Pipelines
 
 ---
 
-##  Technology Stack
+## 🛠️ Tech Stack
 
-### Programming Languages
+### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,sql" />
+</p>
 
 ### Machine Learning & Deep Learning
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+</p>
+
+`Scikit-learn` · `NumPy` · `Pandas`
 
 ### Computer Vision
 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=opencv" />
+</p>
 
-### Backend & APIs
+`CNNs` · `Vision Transformers` · `Object Detection` · `Segmentation` · `Tracking`
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
+### AI & Generative Models
 
-### DevOps & MLOps
+`Transformers` · `Vision Transformers` · `Diffusion Models` · `Autoencoders`
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)
+### Backend & Model Serving
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask" />
+</p>
+
+### MLOps & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,linux,git" />
+</p>
+
+`Model Serving` · `CI/CD` · `Experiment Tracking` · `Production ML`
 
 ### AI Platforms
 
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)
+<p>
+  <img src="https://skillicons.dev/icons?i=huggingface" />
+</p>
 
 ---
 
-##  Current Focus
+## 🚀 What I Build
 
-* Vision Transformers (ViTs)
-* Diffusion Models
-* Adversarial Machine Learning
-* Generative AI Applications
-* Production AI Systems
-* AI Infrastructure & MLOps
+I am particularly interested in projects that move beyond notebooks and experiments.
 
----
+### Research → Model
 
-##  Connect With Me
+Developing and evaluating deep learning architectures, experimenting with new approaches, and studying model behavior and robustness.
 
-📧 **Email:** [vidhansavaliya123@gmail.com](mailto:vidhansavaliya123@gmail.com)
+### Model → System
 
-💼 **LinkedIn:** https://linkedin.com/in/vidhansavaliya/
+Turning trained models into usable applications through APIs, optimized inference pipelines, and scalable infrastructure.
 
-🤗 **Hugging Face:** https://huggingface.co/Vidhansavaliya123
+### System → Production
 
-🐙 **GitHub:** https://github.com/vidhan-savaliya
+Containerizing, deploying, monitoring, and maintaining ML systems with reproducibility and reliability in mind.
 
 ---
 
-> *"Building intelligent systems that are not only accurate, but robust, scalable, and useful in the real world."*
+## 📌 Current Focus
+
+```text
+Computer Vision          ████████████████████
+AI Robustness             ██████████████████░░
+Deep Learning             ████████████████████
+Vision Transformers       █████████████████░░░
+Generative AI             ████████████████░░░░
+MLOps / AI Infrastructure ███████████████░░░░░
+```
+
+Currently exploring:
+
+* 🔍 **Vision Transformer robustness**
+* 🛡️ **Adversarial attacks & defenses**
+* 🎨 **Diffusion models**
+* 🤖 **Generative AI applications**
+* ⚡ **Efficient AI inference**
+* ☁️ **Production ML & MLOps**
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vidhan-savaliya&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidhan-savaliya&layout=compact&theme=github_dark&hide_border=true" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vidhan-savaliya&theme=github-dark-blue&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vidhan-savaliya&theme=github-dark&hide_border=true&area=true" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="mailto:vidhansavaliya123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/vidhansavaliya/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://huggingface.co/Vidhansavaliya123">
+    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  </a>
+</p>
+
+---
+
+## 🧩 A Little More About Me
+
+```python
+class VidhanSavaliya:
+
+    role = "Machine Learning Engineer"
+
+    interests = [
+        "Deep Learning",
+        "Computer Vision",
+        "AI Security",
+        "Adversarial ML",
+        "Generative AI",
+        "MLOps"
+    ]
+
+    currently_exploring = [
+        "Vision Transformers",
+        "Diffusion Models",
+        "Robust AI",
+        "Efficient AI Systems"
+    ]
+
+    philosophy = "Build models that work beyond the notebook."
+```
+
+---
+
+> **Building AI systems that are accurate, robust, scalable, and useful in the real world.**
