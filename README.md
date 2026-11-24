@@ -185,32 +185,4 @@ Currently exploring:
 
 ---
 
-## 🧩 A Little More About Me
-
-```python
-class VidhanSavaliya:
-
-    role = "Machine Learning Engineer"
-
-    interests = [
-        "Deep Learning",
-        "Computer Vision",
-        "AI Security",
-        "Adversarial ML",
-        "Generative AI",
-        "MLOps"
-    ]
-
-    currently_exploring = [
-        "Vision Transformers",
-        "Diffusion Models",
-        "Robust AI",
-        "Efficient AI Systems"
-    ]
-
-    philosophy = "Build models that work beyond the notebook."
-```
-
----
-
 > **Building AI systems that are accurate, robust, scalable, and useful in the real world.**
