@@ -22,46 +22,6 @@ I enjoy understanding how models work under the hood, finding where they fail, a
 
 ---
 
-## 🔬 Research & Technical Interests
-
-My current interests revolve around making AI systems more capable, efficient, and robust.
-
-**Computer Vision**
-
-* Vision Transformers (ViTs)
-* Object Detection & Tracking
-* Image Classification
-* Semantic Segmentation
-* Visual Representation Learning
-* Real-Time Vision Systems
-
-**AI Security & Robustness**
-
-* Adversarial Machine Learning
-* FGSM & PGD Attacks
-* Adversarial Robustness
-* Vision Model Security
-* Model Explainability
-* Robust AI Systems
-
-**Generative AI**
-
-* Diffusion Models
-* Generative Vision Systems
-* Representation Learning
-* Multimodal AI
-
-**Machine Learning Systems**
-
-* Model Optimization
-* Model Serving
-* ML APIs
-* Containerized Deployment
-* Experiment Tracking
-* Production ML Pipelines
-
----
-
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -143,16 +103,16 @@ MLOps / AI Infrastructure ███████████████░░░
 
 Currently exploring:
 
-* 🔍 **Vision Transformer robustness**
-* 🛡️ **Adversarial attacks & defenses**
-* 🎨 **Diffusion models**
-* 🤖 **Generative AI applications**
-* ⚡ **Efficient AI inference**
-* ☁️ **Production ML & MLOps**
+*  **Vision Transformer robustness**
+*  **Adversarial attacks & defenses**
+*  **Diffusion models**
+*  **Generative AI applications**
+*  **Efficient AI inference**
+*  **Production ML & MLOps**
 
 ---
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vidhan-savaliya&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="170"/>
@@ -169,7 +129,7 @@ Currently exploring:
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 <p align="left">
   <a href="mailto:vidhansavaliya123@gmail.com">
