@@ -1,148 +1,138 @@
 # Hi, I'm Vidhan Savaliya 👋
 
-### Machine Learning Engineer · Deep Learning · Computer Vision · AI Research
+### M.Tech AI @ IIT Jodhpur · Machine Learning · Computer Vision · AI Engineering
 
-I build **intelligent, robust, and production-ready AI systems** at the intersection of Machine Learning, Deep Learning, Computer Vision, and AI infrastructure.
+I’m an AI/ML engineer interested in building reliable systems that move from research and experimentation into useful applications. My work spans deep learning, computer vision, speech, model robustness, and production ML.
 
-My work focuses on taking ideas from **research → experimentation → deployment**, with particular interests in **adversarial machine learning, model robustness, Vision Transformers, diffusion models, and efficient AI systems**.
+I enjoy understanding how models behave, testing where they fail, and turning promising ideas into practical systems.
 
-I enjoy understanding how models work under the hood, finding where they fail, and building systems that are not only accurate—but **reliable, scalable, and useful in the real world**.
+- 🎓 Pursuing an **M.Tech in Artificial Intelligence at IIT Jodhpur**
+- 🔬 Exploring **AI robustness, adversarial machine learning, and Vision Transformers**
+- 🛠️ Building end-to-end ML applications, from training and evaluation to deployment
+- 🤝 Open to AI/ML research and engineering collaborations
 
 ---
 
-## 🧠 About Me
+## 🧑‍💻 About Me
 
-* 🔭 Working on **Machine Learning, Deep Learning & Computer Vision**
-* 🧪 Exploring **Adversarial Machine Learning & AI Robustness**
-* 👁️ Interested in **Vision Transformers, Generative AI & Diffusion Models**
-* ⚙️ Building **end-to-end ML systems and production AI applications**
-* 🚀 Interested in **MLOps, model serving & scalable AI infrastructure**
-* 📚 Continuously exploring emerging research in **AI & Deep Learning**
-* 🤝 Open to interesting **AI/ML research and engineering collaborations**
+My interests include computer vision, generative AI, speech processing, and efficient model serving. I have worked on projects involving image classification, speech emotion recognition, video understanding, and model robustness.
+
+Outside technical work, I serve as the **Overall Coordinator of E-Cell IIT Jodhpur** and lead **Sandstone Summit 6.0**.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+**Languages:** Python · C++ · Java · SQL · JavaScript
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,sql" />
-</p>
+**ML & Deep Learning:** PyTorch · TensorFlow · Scikit-learn · NumPy · Pandas · Hugging Face Transformers
 
-### Machine Learning & Deep Learning
+**Computer Vision:** OpenCV · CNNs · Vision Transformers · Image Classification · Video Understanding
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-</p>
+**Generative AI:** Large Language Models · QLoRA · LoRA · Transformers · Diffusion Models
 
-`Scikit-learn` · `NumPy` · `Pandas`
+**Speech & Audio:** Wav2Vec2 · Librosa · Speech Emotion Recognition
 
-### Computer Vision
+**Backend & Deployment:** FastAPI · Flask · Docker · Linux · Git · Hugging Face Hub
 
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv" />
-</p>
-
-`CNNs` · `Vision Transformers` · `Object Detection` · `Segmentation` · `Tracking`
-
-### AI & Generative Models
-
-`Transformers` · `Vision Transformers` · `Diffusion Models` · `Autoencoders`
-
-### Backend & Model Serving
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask" />
-</p>
-
-### MLOps & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git" />
-</p>
-
-`Model Serving` · `CI/CD` · `Experiment Tracking` · `Production ML`
-
-### AI Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=huggingface" />
-</p>
+**Experimentation & MLOps:** Weights & Biases · Optuna · Model Evaluation · API Serving · CI/CD
 
 ---
 
-## 🚀 What I Build
+## 🚀 Featured Projects
 
-I am particularly interested in projects that move beyond notebooks and experiments.
+### Crop Disease Advisor — Vision and LLM Pipeline
 
-### Research → Model
+Built a crop disease identification and advisory system combining image classification with generated treatment guidance.
 
-Developing and evaluating deep learning architectures, experimenting with new approaches, and studying model behavior and robustness.
+- Trained an **EfficientNet-B4** classifier across 38 disease classes, achieving **96.8% accuracy** and **97.1% AUC**.
+- Fine-tuned **Qwen2.5-3B** with QLoRA to generate structured treatment plans and regional, seasonal guidance.
+- Reported a **BERTScore F1 of 81.68%** for generated advisory outputs.
+- Deployed the application using FastAPI, Render, and Hugging Face Spaces.
 
-### Model → System
+**Tools:** PyTorch · EfficientNet · Qwen2.5 · QLoRA · FastAPI · Hugging Face · Weights & Biases
 
-Turning trained models into usable applications through APIs, optimized inference pipelines, and scalable infrastructure.
+### FairSER — Fair Speech Emotion Recognition
 
-### System → Production
+Developed a multilingual speech emotion recognition pipeline using Wav2Vec2, with evaluation across language, gender, and accent groups.
 
-Containerizing, deploying, monitoring, and maintaining ML systems with reproducibility and reliability in mind.
+- Worked with Hindi and English speech data and four emotion classes.
+- Compared zero-shot evaluation and fine-tuning approaches, including LoRA and gradual unfreezing.
+- Evaluated fairness, robustness, calibration, and model explanations.
+
+**Tools:** PyTorch · Wav2Vec2 · PEFT · Optuna · Librosa · AudioTrust
+
+### Vision Transformer Robustness — Research Project
+
+Studied adversarial vulnerabilities in Vision Transformers and approaches for detecting and reducing model failures.
+
+- Benchmarked adversarial attacks on ViT models using CIFAR-10.
+- Explored explanation-aware detection and attention-regularized training.
+- Investigated how adversarial perturbations affect model predictions and attention behavior.
+
+**Tools:** PyTorch · Vision Transformers · Adversarial ML · Explainability
+
+### Video Activity Recognition
+
+Built a video classification pipeline using 3D CNNs and explored improvements through preprocessing and hyperparameter tuning.
+
+**Tools:** PyTorch · OpenCV · NumPy · Scikit-learn
 
 ---
 
-## 📌 Current Focus
+## 🏆 Achievements
 
-```text
-Computer Vision          ████████████████████
-AI Robustness             ██████████████████░░
-Deep Learning             ████████████████████
-Vision Transformers       █████████████████░░░
-Generative AI             ████████████████░░░░
-MLOps / AI Infrastructure ███████████████░░░░░
-```
-
-Currently exploring:
-
-*  **Vision Transformer robustness**
-*  **Adversarial attacks & defenses**
-*  **Diffusion models**
-*  **Generative AI applications**
-*  **Efficient AI inference**
-*  **Production ML & MLOps**
+- Selected for **Amazon ML Summer School 2026**, among the top 3,000 candidates from 134,421+ applicants.
+- Secured **11th rank in Amazon ML Challenge 2025**.
+- Selected as a **Grand Finale participant in SSIP Hackathon 2022**.
+- **National Finalist, Flipkart GRID 8.0**.
+- Shortlisted for the **Qualcomm Innovation Fellowship finals**.
 
 ---
 
-##  GitHub Analytics
+## 🧭 Leadership
+
+- **Overall Coordinator, E-Cell IIT Jodhpur** — AY 2026–27
+- **Head, Sandstone Summit 6.0**
+- **Head, Institute Student Wellbeing Committee (ISWC), IIT Jodhpur**
+
+---
+
+## 📚 Current Interests
+
+- Vision Transformer robustness
+- Adversarial attacks and defenses
+- Generative AI and diffusion models
+- Efficient inference and model serving
+- Reproducible ML and MLOps
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vidhan-savaliya&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidhan-savaliya&layout=compact&theme=github_dark&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=vidhan-savaliya&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="170" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidhan-savaliya&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=vidhan-savaliya&theme=github-dark-blue&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vidhan-savaliya&theme=github-dark&hide_border=true&area=true" />
+  <img src="https://streak-stats.demolab.com?user=vidhan-savaliya&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
 </p>
 
 ---
 
-##  Connect With Me
+## 📫 Connect With Me
 
 <p align="left">
   <a href="mailto:vidhansavaliya123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://linkedin.com/in/vidhansavaliya/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://huggingface.co/Vidhansavaliya123">
-    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
   </a>
 </p>
 
----
-
-> **Building AI systems that are accurate, robust, scalable, and useful in the real world.**
+> Building AI systems that are accurate, robust, and useful in the real world.
